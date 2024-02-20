@@ -1,9 +1,9 @@
 # Blog - Computação Visual - Mackenzie
 
-|NOME                           |TIA                 |
+|NOME                           |RA                 |
 |-------------------------------|--------------------|
 |Filipe Costa Pereira           |32106521            |
-|Maisa Folgueral                |32121385            |
+|Maisa Folgueral                |10388673            |
 
 ## Páginas
 
