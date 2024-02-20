@@ -1,9 +1,7 @@
-# Aplicações de Computação Visual
+* ## Computação Gráfica
 
-* Computação Gráfica
+* ## Visão Computacional
 
-* Visão Computacional
-
-* Processamento de Imagens
+* ## Processamento de Imagens
 
 ## Referências
