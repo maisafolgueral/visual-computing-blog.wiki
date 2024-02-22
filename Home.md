@@ -8,5 +8,5 @@
 
 ## Páginas
 
-### [**Atividade 1 - O que é Computação Visual?**]()
+### [**Atividade 1 - O que é Computação Visual?**](https://github.com/maisafolgueral/visual-computing-blog/wiki/O-que-%C3%A9-Computa%C3%A7%C3%A3o-Visual%3F)
 ### [**Atividade 2 - Aplicações de Computação Visual**](https://github.com/maisafolgueral/visual-computing-blog/wiki/Aplica%C3%A7%C3%B5es-de-Computa%C3%A7%C3%A3o-Visual)
