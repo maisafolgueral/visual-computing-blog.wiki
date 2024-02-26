@@ -1,6 +1,10 @@
-## Computação Gráfica
+|NOME                           |RA                 |
+|-------------------------------|--------------------|
+|Filipe Costa Pereira           |32106521            |
+|Maisa Folgueral                |10388673            |
+|Matheus Farias                 |10389458            |
 
-Matheus Farias de Oliveira Matsumoto - 10389458 : 
+## Computação Gráfica
 
 > Um software muito conhecido na área de computação gráfica é o Blender. Ele é um software de código aberto que suporta todo pipeline 3D, como modelagem, rigging, animação, simulação, renderização, composição e rastreamento de movimento e até mesmo edição de vídeo. 
 
@@ -13,15 +17,26 @@ Matheus Farias de Oliveira Matsumoto - 10389458 :
 
 ## Visão Computacional
 
+> .
+
 ## Processamento de Imagens
 
-Este tipo de aplicação de Computação Visual é dividido em três partes: Restauração, Realce e Compreensão. Envolve o ser humano e o seu ciclo visual, ou seja, as imagens são analisadas e modificadas por pessoas.<br/>
-Na restauração, é o processo que se faz para recuperar a imagem que possui um certo nível de degradação, voltando assim a sua aparência original. O realce é o processo de melhorar a imagem para que fique mais visível ao olho humano. A compreensão da imagem é a redução de dados desnecessários na visualização da imagem, redução da redundância de dados.
+> O processamento de imagens é qualquer modificação feita nelas. Uma das aplicações possíveis são os filtros, que foram criados através da operação convolução. A convolução é o processo de pegar uma máscara com valores e efetuar operações, gerando uma nova imagem.
+
+> Atualmente esta aplicação é muito utilizada nas redes sociais, como no Instagram. As pessoas utilizam destas alterações para melhorar a qualidade da imagem em aspectos visuais, isto é, dar ampliação do contraste, eliminação de padrões periódicos e melhoria nas acentuação das características.
+
+> O processo para que este filtro seja aplicado consiste em escolher a foto, abrir um software de edição de imagem, selecionar um filtro de sua preferência, ajustar as configurações e aplicá-lo, dando assim origem a uma nova foto, podendo salvá-la onde desejar.
+
+> Esta aplicação foi escolhida por ser algo muito popular, que proporciona a modificação da imagem de uma forma fácil e rápida. Porém, ás vezes são utilizados em excesso porque as pessoas utilizam para esconder as "imperfeições" com o objetivo de serem aceitas, criando um padrão de beleza irreal, enganando elas mesmas e causando problemas de saúde mental.
 
 ## Referências
-
-Matheus Farias de Oliveira Matsumoto: 
 
 > BLENDER, Blender Foundation, 2024, Secção: About. Disponível em: https://www.blender.org/about/ . Acesso em 24 de fev. 2024.
 
 > SERGEEV, Arti. Is "Blender Becoming An Industry Standard?". 80LV, 4 de dez. 2020. Disponível em: https://80.lv/articles/is-blender-becoming-an-industry-standard/ . Acesso em 24 de fev. 2024.
+
+> LODUR, F. O que é Processamento de Imagens? (e algumas aplicações). Disponível em: <https://blog.codedojo.com.br/o-que-%C3%A9-processamento-de-imagens-e-algumas-aplica%C3%A7%C3%B5es-b7c71a6cfefb>. Acesso em 26 de fev. 2024.
+
+> Capítulo 5 Filtragem de Imagens. [s.l: s.n.]. Disponível em: <http://computacaografica.ic.uff.br/transparenciasvol2cap5.pdf>. Acesso em 26 de fev. 2024.
+
+> Qual o objetivo do uso do processamento digital de imagens? Disponível em: <https://www.portalinsights.com.br/perguntas-frequentes/qual-o-objetivo-do-uso-do-processamento-digital-de-imagens>. Acesso em 26 fev. 2024.
